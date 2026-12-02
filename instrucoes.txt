@@ -1,0 +1,3 @@
+crie outra pagina em pages com o nome 002_Felipe.py
+escolha um tema para essa pagina
+VOCE PODE ESCOLHER LIVREMENTE
